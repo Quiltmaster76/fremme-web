@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personvern – Fremme / Privacy – GeoWake</title>
+<style>
+  :root { --bg:#f5f3ef; --ink:#1f2a37; --muted:#5b6472; --accent:#3d5a80; --warm:#c8664a; --card:#ffffff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141a22; --ink:#e9e6e0; --muted:#a3abb7; --accent:#8fb0d9; --warm:#e08a6e; --card:#1c2430; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:32px 20px 64px; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-weight:400; font-size:2.2rem; margin:0 0 4px; }
+  h2 { font-size:1.15rem; margin:32px 0 8px; color:var(--accent); }
+  p, li { margin:0 0 10px; }
+  ul { padding-left:22px; }
+  .meta { color:var(--muted); font-size:.95rem; }
+  .lang { margin:16px 0 28px; font-size:.95rem; }
+  .lang a { color:var(--accent); }
+  .box { background:var(--card); border-left:4px solid var(--warm); padding:14px 18px; border-radius:8px; margin:18px 0; }
+  hr { border:0; border-top:1px solid color-mix(in srgb, var(--muted) 35%, transparent); margin:56px 0 40px; }
+  a { color:var(--accent); }
+  footer { color:var(--muted); font-size:.9rem; margin-top:48px; }
+</style>
+</head>
+<body>
+<main>
+
+<section id="nb" lang="nb">
+  <h1>Personvern i Fremme</h1>
+  <p class="meta">Gjelder appen Fremme (GeoWake på engelsk) for iPhone og Android. Sist oppdatert 29. november 2026.</p>
+  <p class="lang"><a href="#en">English version below</a></p>
+
+  <div class="box">
+    <strong>Kort fortalt:</strong> Fremme har ingen brukerkonto, ingen reklame, ingen analyse- eller sporingsverktøy, og utvikleren samler ikke inn opplysninger om deg. Posisjonen din brukes på telefonen for å vekke deg når du nærmer deg målet. Noen funksjoner sender søk og posisjon til tjenestene som er nevnt under.
+  </div>
+
+  <h2>Hvem står bak</h2>
+  <p>Fremme er laget av Ketil Solberg (utviklernavn Kingkaloo), Norge. Kontakt: <a href="mailto:ketilsolberg76@gmail.com">ketilsolberg76@gmail.com</a>.</p>
+
+  <h2>Posisjon</h2>
+  <p>Appen bruker posisjonen din for å vise deg på kartet, regne ut avstanden til målet og starte alarmen når du er innenfor radiusen du har valgt.</p>
+  <p>Når en alarm er aktiv, bruker appen posisjonen også i bakgrunnen og når skjermen er låst. Ellers kan ikke alarmen gå. På Android vises da et fast varsel («Fremme følger med»). Når du stopper alarmen eller er fremme, slutter appen å følge posisjonen i bakgrunnen.</p>
+  <p>Posisjonen lagres ikke hos utvikleren og sendes ikke til utvikleren.</p>
+
+  <h2>Det som lagres på telefonen</h2>
+  <ul>
+    <li>Favoritter (navn, sted og radius) og historikk over de siste målene dine</li>
+    <li>Innstillinger som språk, tema og alarmtype (lyd/vibrasjon)</li>
+    <li>Tilstanden til en aktiv alarm (mål og radius), så alarmen virker selv om appen lukkes</li>
+  </ul>
+  <p>Dette ligger bare på telefonen din og slettes når du sletter appen. Du kan også slette favoritter og historikk i appen.</p>
+
+  <h2>Tjenester appen kontakter</h2>
+  <p>For at noen funksjoner skal virke, sender appen forespørsler direkte fra telefonen til disse tjenestene. Som all trafikk på internett inneholder de IP-adressen din. Tjenestene behandler opplysningene etter sine egne personvernregler.</p>
+  <ul>
+    <li><strong>Entur</strong> (Norge): stedssøk (det du skriver, og omtrentlig posisjon slik at treff nær deg kommer først), avganger nær deg (posisjon), og reiser og kjøretøyposisjoner når du følger en buss, et tog eller en bane.</li>
+    <li><strong>Photon (Komoot)</strong> og <strong>Nominatim (OpenStreetMap)</strong>: brukes bare som reserve hvis Entur ikke gir treff. De får det du søker etter, og Photon også omtrentlig posisjon.</li>
+    <li><strong>Kart:</strong> Apple Maps på iPhone og Google Maps på Android. Kartet lastes fra Apple eller Google, som da får vite hvilket område som vises.</li>
+    <li><strong>Expo (EAS Update)</strong>: når appen starter, sjekker den om det finnes en ny versjon av appens innhold. Forespørselen inneholder teknisk informasjon som appversjon, plattform og en tilfeldig installasjons-ID, som ikke er knyttet til deg som person.</li>
+  </ul>
+  <p>Varsler og alarmer lages på telefonen. Appen bruker ikke push-varsler fra en server.</p>
+
+  <h2>Det appen ikke gjør</h2>
+  <ul>
+    <li>Ingen brukerkonto eller innlogging</li>
+    <li>Ingen reklame og ingen analyse- eller sporingsverktøy</li>
+    <li>Ingen salg eller deling av opplysninger med andre enn tjenestene over</li>
+    <li>Appen tar ikke opp lyd og bruker ikke kamera eller kontakter</li>
+  </ul>
+  <p>Apple og Google kan sende anonymiserte krasjrapporter til utvikleren hvis du har slått det på i innstillingene på telefonen.</p>
+
+  <h2>Barn</h2>
+  <p>Appen er ikke laget for barn under 13 år og samler ikke bevisst inn opplysninger om barn.</p>
+
+  <h2>Dine rettigheter</h2>
+  <p>Siden utvikleren ikke lagrer opplysninger om deg, er det ingenting hos oss å få innsyn i eller slette. Det som ligger på telefonen, styrer du selv. Har du spørsmål, kontakt oss på e-posten over. Du kan også klage til <a href="https://www.datatilsynet.no">Datatilsynet</a>.</p>
+
+  <h2>Endringer</h2>
+  <p>Hvis appen får nye funksjoner som påvirker personvernet (for eksempel kjøp av Pro-versjonen), oppdateres denne siden, og datoen øverst endres.</p>
+</section>
+
+<hr>
+
+<section id="en" lang="en">
+  <h1>Privacy in GeoWake</h1>
+  <p class="meta">Applies to the app GeoWake (Fremme in Norwegian) for iPhone and Android. Last updated 29 November 2026.</p>
+  <p class="lang"><a href="#nb">Norsk versjon øverst</a></p>
+
+  <div class="box">
+    <strong>In short:</strong> GeoWake has no user account, no ads and no analytics or tracking tools, and the developer does not collect any information about you. Your location is used on your phone to wake you as you approach your destination. Some features send searches and location to the services listed below.
+  </div>
+
+  <h2>Who we are</h2>
+  <p>GeoWake is made by Ketil Solberg (developer name Kingkaloo), Norway. Contact: <a href="mailto:ketilsolberg76@gmail.com">ketilsolberg76@gmail.com</a>.</p>
+
+  <h2>Location</h2>
+  <p>The app uses your location to show you on the map, calculate the distance to your destination and start the alarm when you are within the radius you chose.</p>
+  <p>While an alarm is active, the app also uses your location in the background and when the screen is locked. Without this, the alarm cannot go off. On Android, a persistent notification is shown («GeoWake is watching»). When you stop the alarm or arrive, the app stops tracking your location in the background.</p>
+  <p>Your location is not stored by or sent to the developer.</p>
+
+  <h2>What is stored on your phone</h2>
+  <ul>
+    <li>Favourites (name, place and radius) and a history of your recent destinations</li>
+    <li>Settings such as language, theme and alarm type (sound/vibration)</li>
+    <li>The state of an active alarm (destination and radius), so the alarm works even if the app is closed</li>
+  </ul>
+  <p>This stays on your phone only and is deleted when you delete the app. You can also delete favourites and history in the app.</p>
+
+  <h2>Services the app contacts</h2>
+  <p>For some features to work, the app sends requests directly from your phone to these services. Like all internet traffic, they include your IP address. The services process this information under their own privacy policies.</p>
+  <ul>
+    <li><strong>Entur</strong> (Norway): place search (what you type, and your approximate location so nearby results come first), departures near you (location), and trips and vehicle positions when you follow a bus, train or tram.</li>
+    <li><strong>Photon (Komoot)</strong> and <strong>Nominatim (OpenStreetMap)</strong>: used only as a fallback if Entur returns no results. They receive your search text, and Photon also your approximate location.</li>
+    <li><strong>Maps:</strong> Apple Maps on iPhone and Google Maps on Android. Map tiles are loaded from Apple or Google, who then know which area is shown.</li>
+    <li><strong>Expo (EAS Update)</strong>: when the app starts, it checks for a new version of the app's content. The request includes technical information such as app version, platform and a random installation ID that is not linked to you as a person.</li>
+  </ul>
+  <p>Notifications and alarms are created on the phone. The app does not use push notifications from a server.</p>
+
+  <h2>What the app does not do</h2>
+  <ul>
+    <li>No user account or sign-in</li>
+    <li>No ads and no analytics or tracking tools</li>
+    <li>No selling or sharing of information with anyone other than the services above</li>
+    <li>The app does not record audio and does not use the camera or contacts</li>
+  </ul>
+  <p>Apple and Google may send anonymised crash reports to the developer if you have enabled this in your phone's settings.</p>
+
+  <h2>Children</h2>
+  <p>The app is not designed for children under 13 and does not knowingly collect information about children.</p>
+
+  <h2>Your rights</h2>
+  <p>Since the developer does not store any information about you, there is nothing held by us to access or delete. You control what is on your phone. If you have questions, contact us at the email above. You may also complain to the Norwegian Data Protection Authority, <a href="https://www.datatilsynet.no/en/">Datatilsynet</a>.</p>
+
+  <h2>Changes</h2>
+  <p>If the app gets new features that affect privacy (for example purchasing the Pro version), this page will be updated and the date at the top changed.</p>
+</section>
+
+<footer>Fremme / GeoWake · <a href="./">fremme.app</a></footer>
+</main>
+</body>
+</html>
