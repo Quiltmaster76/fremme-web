@@ -4,14 +4,15 @@
  "areas": [
   {
    "name": "kanarioyene",
-   "made": "2026-12-14T23:08:06Z",
+   "made": "2026-12-14T23:48:21Z",
    "bbox": [
     27.6,
     -18.2,
     29.3,
     -13.4
    ],
-   "stops": 7863
+   "stops": 7863,
+   "search": "search-kanarioyene.json"
   }
  ]
 }
