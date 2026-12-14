@@ -31,7 +31,7 @@
 
 <section id="nb" lang="nb">
   <h1>Personvern i Fremme</h1>
-  <p class="meta">Gjelder appen Fremme (GeoWake på engelsk) for iPhone og Android. Sist oppdatert 29. november 2026.</p>
+  <p class="meta">Gjelder appen Fremme (GeoWake på engelsk) for iPhone og Android. Sist oppdatert 15. desember 2026.</p>
   <p class="lang"><a href="#en">English version below</a></p>
 
   <div class="box">
@@ -57,7 +57,8 @@
   <h2>Tjenester appen kontakter</h2>
   <p>For at noen funksjoner skal virke, sender appen forespørsler direkte fra telefonen til disse tjenestene. Som all trafikk på internett inneholder de IP-adressen din. Tjenestene behandler opplysningene etter sine egne personvernregler.</p>
   <ul>
-    <li><strong>Entur</strong> (Norge): stedssøk (det du skriver, og omtrentlig posisjon slik at treff nær deg kommer først), avganger nær deg (posisjon), og reiser og kjøretøyposisjoner når du følger en buss, et tog eller en bane.</li>
+    <li><strong>Entur</strong> (Norge): stedssøk (det du skriver, og omtrentlig posisjon slik at treff nær deg kommer først), avganger nær deg (posisjon), holdeplasser i kartet (området kartet viser), og reiser og kjøretøyposisjoner når du følger en buss, et tog eller en bane.</li>
+    <li><strong>Holdeplasser utenfor Norge:</strong> holdeplassene kommer fra OpenStreetMap. Appen henter dem fra Fremmes egne filer på <strong>GitHub Pages</strong> (GitHub/Microsoft, USA), som da får vite hvilket område på ca. 10 × 10 km kartet viser. For områder uten slike filer spør appen i stedet <strong>Overpass API</strong> (OpenStreetMap-data, servere i Tyskland), som får området kartet viser.</li>
     <li><strong>Photon (Komoot)</strong> og <strong>Nominatim (OpenStreetMap)</strong>: brukes bare som reserve hvis Entur ikke gir treff. De får det du søker etter, og Photon også omtrentlig posisjon.</li>
     <li><strong>Kart:</strong> Apple Maps på iPhone og Google Maps på Android. Kartet lastes fra Apple eller Google, som da får vite hvilket område som vises.</li>
     <li><strong>Expo (EAS Update)</strong>: når appen starter, sjekker den om det finnes en ny versjon av appens innhold. Forespørselen inneholder teknisk informasjon som appversjon, plattform og en tilfeldig installasjons-ID, som ikke er knyttet til deg som person.</li>
@@ -87,7 +88,7 @@
 
 <section id="en" lang="en">
   <h1>Privacy in GeoWake</h1>
-  <p class="meta">Applies to the app GeoWake (Fremme in Norwegian) for iPhone and Android. Last updated 29 November 2026.</p>
+  <p class="meta">Applies to the app GeoWake (Fremme in Norwegian) for iPhone and Android. Last updated 15 December 2026.</p>
   <p class="lang"><a href="#nb">Norsk versjon øverst</a></p>
 
   <div class="box">
@@ -113,7 +114,8 @@
   <h2>Services the app contacts</h2>
   <p>For some features to work, the app sends requests directly from your phone to these services. Like all internet traffic, they include your IP address. The services process this information under their own privacy policies.</p>
   <ul>
-    <li><strong>Entur</strong> (Norway): place search (what you type, and your approximate location so nearby results come first), departures near you (location), and trips and vehicle positions when you follow a bus, train or tram.</li>
+    <li><strong>Entur</strong> (Norway): place search (what you type, and your approximate location so nearby results come first), departures near you (location), stops on the map (the area the map shows), and trips and vehicle positions when you follow a bus, train or tram.</li>
+    <li><strong>Stops outside Norway:</strong> the stops come from OpenStreetMap. The app loads them from GeoWake's own files on <strong>GitHub Pages</strong> (GitHub/Microsoft, USA), which then learns which area of about 10 × 10 km the map shows. For areas without such files, the app instead asks the <strong>Overpass API</strong> (OpenStreetMap data, servers in Germany), which receives the area the map shows.</li>
     <li><strong>Photon (Komoot)</strong> and <strong>Nominatim (OpenStreetMap)</strong>: used only as a fallback if Entur returns no results. They receive your search text, and Photon also your approximate location.</li>
     <li><strong>Maps:</strong> Apple Maps on iPhone and Google Maps on Android. Map tiles are loaded from Apple or Google, who then know which area is shown.</li>
     <li><strong>Expo (EAS Update)</strong>: when the app starts, it checks for a new version of the app's content. The request includes technical information such as app version, platform and a random installation ID that is not linked to you as a person.</li>
